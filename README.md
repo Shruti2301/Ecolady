@@ -8,7 +8,7 @@ barcode · name) → reveal its **ingredients, eco-score, and kinder alternative
 Demo Video:  https://hel1.your-objectstorage.com/hackersquadcontent/project-recordings/project_rec_cmr18jhh300hfpm0kaaij4kqg-2026-06-30T225213.mp4
 
 
-Under the hood, Verdant is a multi-endpoint Runpod Flash pipeline — three serverless endpoints, deployed live. OCR runs on a GPU. A lightweight CPU endpoint identifies the product — and it scales to zero when idle, so it costs nothing between scans. Then a second GPU endpoint runs embeddings to rank the alternatives by meaning, not just keywords.
+Under the hood, Ecolady is a multi-endpoint Runpod Flash pipeline — three serverless endpoints, deployed live. OCR runs on a GPU. A lightweight CPU endpoint identifies the product — and it scales to zero when idle, so it costs nothing between scans. Then a second GPU endpoint runs embeddings to rank the alternatives by meaning, not just keywords.
 
 That's CPU preprocessing feeding GPU inference — Flash as a real orchestration layer, not just a deployment shortcut. And I got here by writing plain Python functions and running one command — flash deploy. No Docker, no rebuild cycles.
 
