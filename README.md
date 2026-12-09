@@ -1,4 +1,4 @@
-# 🌿 Verdant — scan consciously, choose beautifully
+# 🌿 Ecolady - scan consciously, choose beautifully
 
 A romantic, eco-friendly product analyzer. Scan any product (camera · photo ·
 barcode · name) → reveal its **ingredients, eco-score, and kinder alternatives**
